@@ -5,3 +5,5 @@ An _archive_ is a file that compresses _an entry in file system_.
 To illustrate we give the symbolic structre of an _archive_:
 
 ![Structre of an archive](https://github.com/CadmiumC48/ozturks-compression/blob/wiki-images/archive_struct.png)
+
+For more information about Öztürk's compression, [see this page]()
