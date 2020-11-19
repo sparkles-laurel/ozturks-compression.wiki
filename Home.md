@@ -5,4 +5,4 @@
 
 ## What is an archive?
 
-See [this](https://github.com/..) page.
+See [this](https://github.com/CadmiumC48/ozturks-compression/wiki/What-is-an-archive%3F) page.
