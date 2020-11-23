@@ -35,5 +35,5 @@ _Öztürk's compression_ is used for _a single file_.<a href="#note1"><h6>[1]</h
    </tbody>
 </table>
 <div id="note-1">
-<h6>Some ohter systems (e.g Windows Cabinet Maker) are also used for compressing a single file, however, they cannot be adapted for the _normal_ archive model.</h6>
+<h6>Some ohter systems (e.g Windows Cabinet Maker) are also used for compressing a single file, however, they cannot be adapted for the <i>normal</i> archive model.</h6>
 </div>
