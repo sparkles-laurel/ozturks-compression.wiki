@@ -35,8 +35,8 @@ _Öztürk's compression_ is used for _a single file_.<a href="#note1"><h6>[1]</h
    </tbody>
 </table>
 
-This is the symbolic structre of Compote:
-![Structre of Compote](https://github.com/CadmiumC48/ozturks-compression/blob/main/wiki-images/struct-ozturks-compression.png)
+This is the symbolic structre of a Compote package:
+![Structre of a Compote Package](https://github.com/CadmiumC48/ozturks-compression/blob/main/wiki-images/struct-ozturks-compression.png)
 
 <div id="note-1">
 <h6>Some ohter systems (e.g Windows Cabinet Maker) are also used for compressing a single file, however, they cannot be adapted for the <i>normal</i> archive model.</h6>
