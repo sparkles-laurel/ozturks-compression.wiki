@@ -1,4 +1,4 @@
-# Where does Öztürk's Compression seperates from an archive?
+# Where does Öztürk's Compression seperate from an archive?
 
 At the home page of the wiki, we said 
 > Öztürk's compression adapts a single file to the purpose of an archive.
